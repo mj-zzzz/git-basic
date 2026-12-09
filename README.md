@@ -4,19 +4,16 @@
 
 ## 🎯 About Me
 
-AI활용을 통한 Agent 개발을 목표로 하고 있습니다.
+AI muti-Agent 개발을 목표로 하고 있습니다.
 
 ## 💻 기술 스택
 
-- Frontend: HTML5, CSS3, JavaScript, React
-- Backend: Node.js, Express
-- Database: MongoDB, MySQL
-- Version Control: Git, GitHub
-<<<<<<< HEAD
-- certificate: 
-=======
+- Frontend: 
+- Backend: 
+- Database: 
+- Version Control: 
 - certificate: CPA, 재경관리사
->>>>>>> origin/main
+
 
 ## 🚀 프로젝트
 -
