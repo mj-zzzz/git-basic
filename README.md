@@ -26,7 +26,7 @@ AI활용을 통한 Agent 개발을 목표로 하고 있습니다.
 ## 📞 연락처
 
 - 이메일: alswns980228@email.com
-- GitHub: alswns980228@github.com/mj-zzzz
+- GitHub: github.com/mj-zzzz
 
 
 
