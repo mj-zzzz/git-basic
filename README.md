@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3A5F,100:4A90D9&height=180&section=header&text=Accounting%20×%20AI%20Multi-Agent&fontSize=36&fontColor=ffffff" alt="banner" />
 
 
-### 이름
+### 장민준
 
 회계·세무 전문성을 바탕으로, 반복적인 감사·세무 업무를 자동화하는 AI 멀티에이전트를 만듭니다.
 
