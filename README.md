@@ -12,10 +12,10 @@ AI활용을 통한 Agent 개발을 목표로 하고 있습니다.
 - Backend: Node.js, Express
 - Database: MongoDB, MySQL
 - Version Control: Git, GitHub
-- certificate:
+- certificate: 
 
 ## 🚀 프로젝트
-
+-
 
     
 
